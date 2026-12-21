@@ -1,59 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>portfolio</title>
-    <meta name="description" content="Personal developer portfolio.">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@300;400;600;800&display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <!-- Background scene. The glass cards sample this same image, so keep it edge to edge. -->
-    <div class="scene-bg" aria-hidden="true">
-        <img class="scene" src="assets/bg.jpg" alt="" decoding="async">
-    </div>
-
-    <!-- One edge-lens filter per glass card is generated in app.js from the card's shape. -->
-    <svg class="glass-filters" width="0" height="0" aria-hidden="true" focusable="false">
-        <defs id="glassDefs"></defs>
-    </svg>
-
-    <div id="overlay" role="button" tabindex="0" aria-label="Enter site">
-        <div class="overlay-content">
-            <p>click to enter...</p>
-        </div>
-    </div>
-
-    <div class="wrapper" id="wrapper">
-
-        <main class="card main-card" id="profile" aria-label="Profile"></main>
-
-        <section class="card music-card" id="music" aria-label="Music player"></section>
-
-        <section class="card work-card" id="work" aria-labelledby="workTitle">
-            <div class="card-header">
-                <h2 class="section-title" id="workTitle"><i class="fa-solid fa-code" aria-hidden="true"></i> my work <span class="project-count" id="projectCount"></span></h2>
-                <button class="copy-btn" id="copyContact" type="button">copy handle</button>
-            </div>
-            <hr class="divider">
-            <div class="work-grid" id="workGrid"></div>
-            <p class="empty-projects" id="emptyProjects" hidden>No projects yet.</p>
-            <nav class="project-pagination" id="pagination" aria-label="Project pages" hidden>
-                <button type="button" id="previousProjects" aria-label="Previous projects"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
-                <span id="projectPageStatus" role="status" aria-live="polite" aria-atomic="true"></span>
-                <button type="button" id="nextProjects" aria-label="Next projects"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
-            </nav>
-        </section>
-
-    </div>
-
-    <script src="content.js"></script>
-    <script src="app.js" defer></script>
-</body>
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1119" />
+    <meta name="description" content="mizzery — just a guy who likes making stuff on the internet." />
+    <meta property="og:title" content="mizzery" />
+    <meta property="og:description" content="just a guy who likes making stuff on the internet." />
+    <meta property="og:type" content="website" />
+    <title>mizzery</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght,ROND@6..144,100..1000,0..100&display=swap"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
