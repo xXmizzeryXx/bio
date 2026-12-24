@@ -66,7 +66,7 @@ export const site = {
       name: 'caelestia4win',
       desc: 'A Rust-powered Caelestia-inspired shell replacement for Windows.',
       href: 'https://github.com/Plutonium-Workshop/',
-      tag: 'proxy',
+      tag: 'shell',
       accent: '#c7b8ff',
     },
     {
@@ -87,7 +87,7 @@ export const site = {
       name: 'singlefile',
       desc: 'singlefile loader for plutonium',
       href: 'https://github.com/Plutonium-Net/Plutonium/tree/Stelena',
-      tag: 'discord bot',
+      tag: 'loader',
       accent: '#f6b4d3',
     },
     {
