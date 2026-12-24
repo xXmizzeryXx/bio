@@ -63,9 +63,9 @@ export const site = {
       accent: '#a9d9ff',
     },
     {
-      name: 'compaxy',
-      desc: 'web proxy with three interchangeable engines behind one origin',
-      href: 'https://github.com/Plutonium-Net/Plutonium/tree/Compaxy',
+      name: 'caelestia4win',
+      desc: 'A Rust-powered Caelestia-inspired shell replacement for Windows.',
+      href: 'https://github.com/Plutonium-Workshop/',
       tag: 'proxy',
       accent: '#c7b8ff',
     },
@@ -84,8 +84,8 @@ export const site = {
       accent: '#ffc89c',
     },
     {
-      name: 'stelena',
-      desc: 'the plutonium discord bot with a small read-only api',
+      name: 'singlefile',
+      desc: 'singlefile loader for plutonium',
       href: 'https://github.com/Plutonium-Net/Plutonium/tree/Stelena',
       tag: 'discord bot',
       accent: '#f6b4d3',
